@@ -1,8 +1,12 @@
 # Inhoud
 
-- [Inhoud](#inhoud)
+- [Over deze pagina](#over-deze-pagina)
 - [Briefing](#briefing)
 - [Uitwerking van de opdracht](#uitwerking-van-de-opdracht)
+
+# Over deze pagina
+
+Deze pagina is opgedeeld in twee gedeeltes: de briefind, waarin de opdracht duidelijk wordt en de uitwerking van de opdracht, waarin het process duidelijk wordt.
 
 # Briefing
 
