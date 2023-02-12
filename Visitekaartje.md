@@ -53,13 +53,13 @@ Deeltaak die hierbij hoort: 1. schets minimaal 10 ideeen uit.
 
 Ik heb iets meer dan 10 ideeën geschetst voor mijn visitekaartje.
 
-- pics -
+[PICS]
 
 Uiteindelijk heb ik het idee gekozen waarbij ik mijn visitekaartje in dezelfde stijl wil maken als mijn portfolio, omdat ik dit goed bijelkaar vond passen.
 
-- pic-
+[PICS]
 
-## Uitwerken van mijn idee
+## Uitwerking van mijn idee
 
 Deeltaak die hierbij hoort: 2. Werk een van je ideeën netjes uit op papier.
 
@@ -67,11 +67,11 @@ Vervolgens heb ik mijn idee ook uitgewerkt.
 
 Eerste wilde ik een verticaal visitekaartje, omdat ik dit bij andere studenten ook heb gezien. Maar ik vond dit te veel op een webpagina lijken, wat ik eigenlijk niet wilde.
 
-- pics -
+[PICS]
 
 Vervolgens heb ik bedacht om een visitekaartje te maken, dat op een fysiek visitekaartje lijkt: je kan hem flippen, er is geen menu, en je kan je telefoon horizontaal draaien om deze te laten zien.
 
-- pics-
+[PICS]
 
 ## Breakdown schets
 
@@ -79,7 +79,7 @@ Deeltaak die hierbij hoort: 3. Maak een HTML/CSS/JS Breakdown.
 
 Ik heb een breakdown schets gemaakt van mijn idee, zodat ik deze kan gebruiken tijdens het bouwen van mijn visitekaartje. Ik wist niet zo goed hoe ik de CSS en JS erbij moest plaatsen, omdat ik alleen 1 kleur bij de hand has, dus heb ik mij vooral gefocused op de HTML en ben ik daarna begonnen met bouwen.
 
-- pic-
+[PICS]
 
 ## Uitwerking breakdown schets in HTML, CSS en JS
 
@@ -97,7 +97,7 @@ Tenslotte ben ik begonnen met bouwen in de geforkte repository van het vak (deze
 
 Mijn idee was om mijn visitekaartje een flip kaartje te maken, dus heb ik een voorbeeld opgezocht, want ik wist niet hoe ik dit kon doen. De voorbeeld die ik heb gebruikt [kan je hier vinden](https://codepen.io/edeesims/pen/wvpYWW).
 
-Hieronder kan je zien hoe mijn uiteindelijke visitekaartje eruit ziet. [Dit](https://rvdegroen.github.io/web-app-from-scratch-2223/) is de link naar mijn visitekaartje.
+Hieronder kan je zien hoe mijn uiteindelijke visitekaartje eruit ziet. [Dit](https://rvdegroen.github.io/web-app-from-scratch-2223/) is de link naar mijn visitekaartje. Je kan ook op mijn e-mail en github naam klikken.
 
 De voorkant:
 
