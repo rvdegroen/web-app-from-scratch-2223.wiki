@@ -6,7 +6,7 @@
 
 # Over deze pagina
 
-Deze pagina is opgedeeld in twee gedeeltes: de briefind, waarin de opdracht duidelijk wordt en de uitwerking van de opdracht, waarin het process duidelijk wordt.
+Deze pagina is opgedeeld in twee gedeeltes: de briefing, waarin de opdracht duidelijk wordt en de uitwerking van de opdracht, waarin het process duidelijk wordt.
 
 # Briefing
 
