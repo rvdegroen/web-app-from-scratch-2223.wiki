@@ -47,3 +47,34 @@ wat je wilt:
 Plan:
 
 1. zie link voor de code:
+
+https://codepen.io/robertspier/pen/yLxBpLg?editors=0010
+
+# ui stack
+
+blank (zero)
+loading (fb loading state, laten zien/ skeleton screen)
+partial (deel laat zien? to do app, niet genoeg pics/ leeg profiel wat er gaat komen)
+error
+ideal
+
+empty (no likes) (amazon, suggests wat t kan zijn) vs zero (youtube, minder voor jou)
+
+- hoe kom je binnen bij de quotes?
+
+# fetch status
+
+als de json binnen komt kan je textcontent het uitzetten, voor in de function of uit de function dan zet je iets van "loading" aan. denk aan `display.textContent` en dan `display.textContent` > je kan met setTimeOut > langzamer mimicken
+
+error state:
+if response.status >= 200 && response.statis <=299) {
+return response.json();
+} else {
+throw Error(response.statusText)
+}
+
+kijk gwn op google. (throw catch error)
+
+# To do:
+
+design empty state, loading, error > breakdown
