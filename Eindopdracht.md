@@ -25,14 +25,19 @@ De user stories waaruit we kunnen kiezen zijn:
 
 ## Mijn keuze user story
 
-De volgende user story vond ik interessant om te kiezen (user story 1):
+Allereerst heb ik de eerste user story gekozen, omdat ik deze wel interessant vond om te doen:
 
 - Als student digital design, wil ik inspirerende web design quotes kunnen bekijken, zodat ik weer een beetje energie krijg wanneer ik het even niet meer zie zitten met al die hard-core deadlines die op me afkomen.
   [FDND Web Design Quotes API](https://github.com/cmda-minor-web/web-app-from-scratch-2223/blob/main/course/fdnd-quotes.md)
 
+Vervolgens hebben wij in de les te horen gekregen dat deze bovenstaande API eigenlijk niet helemaal compleet is en dat het misschien beter is om een alternatief te zoeken. Daarom ben ik op zoek gegaan naar een "The Office" API, waarop ik ook mijn user story heb aangepast:
+
+- Als student digital design, die ik een fan is van the tv-show: "The Office", wil ik een klein quizje met grappige quotes van de show kunnen bekijken, zodat ik weer een beetje ontspannen en energie krijg wanneer ik het even niet meer zie zitten met al die hard-core deadlines die op me afkomen.
+  [The Office API](https://www.officeapi.dev/)
+
 # Introductie met de API
 
-In dit stukje zal ik specifiek hebben over verschillende API's.
+In dit stukje zal ik specifiek hebben over de HvA quotes API en The Office API.
 
 ## API van de Hva
 
@@ -63,23 +68,17 @@ Alhoewel de API wel voor mij werkte, kreeg ik in de les te horen op dinsdag 14/0
 
 ## The Office API
 
-The Office is 1 van mijn favoriete shows, dus ik wilde hiervoor een API zoeken. Ik heb er toen eentje gevonden, waarvan ik de data niet kon fetchen. Eerst heb ik het in codepen geprobeerd, waarvan ik niks erug kreeg.
+The Office is 1 van mijn favoriete shows, dus ik wilde hiervoor een web API zoeken. Ik heb toen [The Office API](https://www.officeapi.dev/) gevonden. Vervolgens ben ik begonnen om de data te fetchen om te testen of deze API ook daadwerkelijk werkt.
 
-[/images/fetch2.png]]
-
-Daarna heb ik het in mijn werkmap geprobeerd, waar ik de error kon zien. In de netwerk tab kreeg ik een status code van 301 terug. Ik heb elk voorbeeld linkje ook gebruikt om de data te kunnen fetchen, maar hij deed het jammer genoeg gewoon niet.
-
-[/images/fetch1.png]]
-
-De code die ik heb gebruikt om deze API te fetchen is als volgt, maar werkt dus niet:
+De code die ik heb gebruikt om deze API te fetchen is als volgt:
 
 ```
 
 // Variables
-const myApi = "https://officeapi.dev/api/characters/5e93b4a43af44260882e33b0";
+const myApi = "https://www.officeapi.dev/api/quotes/random";
 
 // fetch all quotes
- getQuote = async (api) => {
+getQuote = async (api) => {
   const response = await fetch(api);
   const data = await response.json();
   console.log(data);
@@ -87,64 +86,100 @@ const myApi = "https://officeapi.dev/api/characters/5e93b4a43af44260882e33b0";
 
 getQuote(myApi);
 
-//fetch("https://officeapi.dev/api/quotes/random")
-//  .then((response) => response.json())
-//  .then((data) => console.log(data))
-//  .catch((error) => console.error(error));
-
-
 ```
 
-##
+Met de bovenstaande code fetch ik een random qoute van de show. Het is me gelukt om deze data te fetchen.
 
-# Schetsen en ideeën
+### API endpoints
 
-In dit stukje zal ik specifiek hebben over mijn schetsen en ideeën.
+De API heeft verschillende endpoints, zoals:
 
-## Zen garden met parallax
+1. https://officeapi.dev/api/episodes
+2. https://officeapi.dev/api/characters
+3. https://officeapi.dev/api/crew
+4. https://officeapi.dev/api/quotes
+5. https://officeapi.dev/api/quotes/:id
+6. https://officeapi.dev/api/quotes/random
 
-Voor deze eerste paar schetsen had ik in gedachten dat ik dit zou maken met de API van school. De user story was: Als student digital design, wil ik inspirerende web design quotes kunnen bekijken, zodat ik weer een beetje energie krijg wanneer ik het even niet meer zie zitten met al die hard-core deadlines die op me afkomen.
+De relevante endpoints die ik ga gebruiken zijn:
+
+1. https://officeapi.dev/api/quotes/random = om een random quote te genereren en weten welke character erbij hoort die deze quote heeft uitgesproken.
+2. https://officeapi.dev/api/characters = om te weten welke characters in deze API zitten, dus welke quotes relevant zijn voor de quotes. Ik heb deze data nodig om te weten voor welke characters ik een afbeeldingen moet "uitknippen" en in een json bestand moet plaatsen.
+
+### The office afbeeldingen
+
+Ik heb een json file gemaakt, waarin ik heb gelinkt naar de afbeeldingen van elke character. Eerst wilde ik blije gezichten (als je weet wie welke quote heeft uitgesproken) en verdrietige gezichten (als je niet weet wie welke quote heeft uitgesproken) gebruiken, maar ik ben van dit idee afgestapt, want dit is een "would have" als je denkt aan de MoSCoW en dus geen prioriteit. Ik wilde niet te lang bezig zijn met iets dat zo'n lage prioriteit heeft.
+
+Ik heb de characters' gezichten met figma uitgeknipt en als PNG geëxporteerd, zodat ik een alfakanaal heb in mijn afbeelding waardoor de achtergrond transparant wordt. De afbeeldingen heb ik opgezocht op [google](https://www.google.com/search?q=the+office+characters&rlz=1C1ONGR_nlNL1003NL1003&oq=the+office+characters&aqs=chrome..69i57j0i512l9.2688j1j7&sourceid=chrome&ie=UTF-8).
+
+[[/images/google.png]]
+
+Hier heb je een overzicht met alle afbeeldingen die ik heb uitgeknipt:
+
+[[/images/characteroverzicht.png]]
+[NOTDONE]
+
+## Ideeën
+
+Ik heb eigenlijk 4 ideeën gehad voor deze opdracht:
+
+1. Een zen garden met een parallax:
 
 Mijn idee was dan ook om een rustige omgeving the ontwerpen, waarin studenten zich ontspannen konden voelen, daarom had ik de "Zen garden" bedacht.
 
-[[/images/api1.png]]
+Als je scrolt zie je allerlei animaties, van vliegende vogels met tekst in het midden, waarvoor de pagina bedoelt is.
 
-### Microinteracties
+Onderaan van de pagina zie je dan een heel "toneel" met allerlei illustraties wat voor de ontspannende sfeer bedoelt is, afhankelijk welke quote je te zien krijgt (dit zou random zijn). Als je een andere quote te zien wil krijgen dan kan je op een button helemaal onderaan drukken.
 
-Helemaal bovenaan de pagina staan allerlei kleine interacties, zoals het stoppen van de muziek, het spelen van de muziek, het volgend nummer kiezen, het vorige nummer kiezen en je gelikte quotes laten zien die ik wilde opslaan in de local storage, zodat ik geen database hoef te gebruiken. Allereerst staat het muziek uit, voor studenten die bijvoorbeeld geen oortjes hebben, maar tegenwoordig hebben veel studenten dit wel en wilde ik van het zintuig horen gebruik maken om bij te dragen bij de ontspannende sfeer.
+2. The Office quotes
 
-[[/images/api2.png]]
+Toen ik bedacht had dat ik de "Office" API wilde gebruiken, had ik bedacht dat je in het midden van de pagina een stapel met papier hebt en vervolgens als je op een papier klikt, dat deze wordt versnipperd.
 
-### Parallax
+[[/images/scehtsidee1.png]]
 
-Vervolgens als je scrolt zie je allerlei animaties, van vliegende vogels met tekst in het midden, waarvoor de pagina bedoelt is.
+3. The Office quotes quiz
 
-[[/images/api2.png]]
+Dit idee is een toevoeging op mijn tweede idee, waarbij ik ook in het midden een stapel papier heb, maar die pas wordt versnipperd als je raadt wie deze quote heeft gezegd. Onderaan de pagina staan "stikcy notes" met de gezichten van elke character erop, waaruit je kan kiezen.
 
-Onderaan van de pagina zie je een heel "toneel" met allerlei illustraties wat voor de ontspannende sfeer bedoelt is, afhankelijk welke quote je te zien krijgt (dit zou random zijn). Als je een andere quote te zien wil krijgen dan kan je op een button helemaal onderaan drukken.
+[[/images/scehtsidee2.png]]
 
-[[/images/api3.png]]
+4. The Office quotes met quiz en gamification
 
-## User Interface
+Dit idee gaat een stuk verder dan idee 3, waarbij ik ook een quiz wilde maken, maar ook een gamification element erbij toevoeg, door punten te tellen en als je dan een aantal quotes goed heb geraden, dat je confetti te zijn krijg.
 
-Allereerst ben ik alleen met een ui begonnen om te schetsen
+Doordat ik eerst had bedacht dat ik dit idee wilde kiezen, was ik ook begonnen met het maken van mijn schets met alle states erin (niet volledig af).
 
-## Wireflow
+[[/images/scehtsidee3.png]]
 
-Vervolgens heb ik de wireflow geschets, waarin de userflow te zien is, waar alle output te zien is en waar alle microinteracties te zien zijn.
+Ik ga nu verklappen dat ik dit idee niet heb gekozen, omdat ik niet zeker wist of ik dit in 3 weken kon maken met alle microinteracties die ik heb geschetst (vliegend opgevouwen papier vliegtuigje dat in de punten vliegt als je er een punt erbij hebt, de papieren die blijven bladeren in de loading state, papieren die door de midden zijn gescheurd bij de error state en het versnipperen van de papieren als je een antwoord goed hebt).
 
-## Breakdown
+## Gekozen idee
 
-Tenslotte heb ik een breakdown schets gemaakt van mijn UI, om de HTML, CSS en JS in kaart te brengen.
+Ik heb uiteindelijk voor mijn derde idee gekozen, omdat ik dit een leuk en speels idee vond om quotes te laten zien en het niet TE complex wilde maken voor mezelf. Ik merk namelijk vaak aan mezelf dat ik vaak een complex idee wil uitwerken en dan breng ik vaak mezelf alleen mar in de problemen. Ik heb wel mijn user story moeten aanpassen van:
 
-# States
+"Als student digital design, wil ik inspirerende web design quotes kunnen bekijken, zodat ik weer een beetje energie krijg wanneer ik het even niet meer zie zitten met al die hard-core deadlines die op me afkomen."
 
-Elke applicatie heeft verschillende states, zo ook deze. De states die ik ga toepassen zijn:
+naar
 
-1. error state
-2. blank state
-3. zero state
-4. loading state
+"Als student digital design, die ik een fan is van the tv-show: "The Office", wil ik een klein quizje met grappige quotes van de show kunnen bekijken, zodat ik weer een beetje ontspannen en energie krijg wanneer ik het even niet meer zie zitten met al die hard-core deadlines die op me afkomen."
+
+# User Interface
+
+Allereerst ben ik alleen met een ui begonnen om te schetsen van alleen de blank state, om een beetje een idee te krijgen hoe ik mijn web app vorm wilde geven:
+
+[[/images/scehtsidee2.png]]
+
+# Breakdownschets
+
+Vervolgens heb ik een breakdown schets gemaakt van mijn UI, om de HTML, CSS en JS in kaart te brengen.
+
+[[/images/breakdown.png]]
+
+# Wireflow & states
+
+Tenslotte heb ik de wireflow geschets, waarin de userflow te zien is, waar alle output te zien is en waar alle microinteracties te zien zijn. Ik heb ook alle states erbij geschreven:
+
+[[/images/wireflow.png]]
 
 # Bouwen
 
