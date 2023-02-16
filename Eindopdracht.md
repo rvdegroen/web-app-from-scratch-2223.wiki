@@ -181,6 +181,16 @@ Tenslotte heb ik de wireflow geschets, waarin de userflow te zien is, waar alle 
 
 [[/images/wireflow.png]]
 
-# Bouwen
+# Eerste Prototype
 
-In dit gedeelte ben ik vooral bezig met het bouwen van de single page.
+Voor vrijdag 17 februari, moest onze eerste "prototype" af zijn, zodat deze getest kan worden. Dit is hoe mijn eerste prototype eruit ziet:
+
+[[/images/prototype1a.png]]
+
+# Feedback & testen week 2
+
+In week 2 heb ik mijn app laten testen door 2 studenten en heb ik feedback op mijn eerste prototype gekregen.
+
+Feedback punten die ik heb ontvangen:
+
+-
