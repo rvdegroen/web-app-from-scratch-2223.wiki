@@ -181,6 +181,20 @@ Tenslotte heb ik de wireflow geschets, waarin de userflow te zien is, waar alle 
 
 [[/images/wireflow.png]]
 
-# Bouwen
+# Eerste Prototype - week 2
 
-In dit gedeelte ben ik vooral bezig met het bouwen van de single page.
+Aan het eind van week 2 heb ik ervoor gezorgd, dat ik een random quote kon fetchen op de pagina. Ik laat verder ook op de pagina zien wie deze quote heeft gezegd. Als je voor nu op het witte vlak klikt, dat een papiertje moet voorstellen, dan krijg je een nieuwe quote te zien.
+
+Verder heb ik mij niet bezig gehouden met styling, waardoor het er niet goed uit ziet, maar dat komt nog.
+
+Een screenshot van mijn eerste prototype:
+
+[[/images/prototype1.png]]
+
+## Feedback op mijn eerste prototype - week 2
+
+Vrijdag 17 februari heb ik een aantal feedback punten gehad van de student assistent Tim met betrekking tot mijn eerste prototype.
+
+- Misschien kan ik de classes uit mijn lists halen voor de character namen en een andere oplossing zoeken om het de tekst anders toe te voegen in Javascript.
+
+- Als ik tijd heb, kijken of ik in mijn Javascript error handling kan toevoegen met try, throw catch etc.
