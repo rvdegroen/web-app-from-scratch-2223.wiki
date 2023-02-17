@@ -197,6 +197,8 @@ Een screenshot van mijn eerste prototype:
 
 Vrijdag 17 februari heb ik een aantal feedback punten gehad van de student assistent Tim met betrekking tot mijn eerste prototype.
 
+- Als ik meer Javascript heb, mijn code opdelen in meerdere bestanden.
+
 - Misschien kan ik de classes uit mijn lists halen voor de character namen en een andere oplossing zoeken om het de tekst anders toe te voegen in Javascript.
 
 - Als ik tijd heb, kijken of ik in mijn Javascript error handling kan toevoegen met try, throw catch etc.
