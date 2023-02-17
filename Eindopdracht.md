@@ -181,7 +181,6 @@ Tenslotte heb ik de wireflow geschets, waarin de userflow te zien is, waar alle 
 
 [[/images/wireflow.png]]
 
-<<<<<<< HEAD
 # Eerste Prototype - week 2
 
 Aan het eind van week 2 heb ik ervoor gezorgd, dat ik een random quote kon fetchen op de pagina. Ik laat verder ook op de pagina zien wie deze quote heeft gezegd. Als je voor nu op het witte vlak klikt, dat een papiertje moet voorstellen, dan krijg je een nieuwe quote te zien.
@@ -194,23 +193,16 @@ Een screenshot van mijn eerste prototype:
 
 ## Feedback op mijn eerste prototype - week 2
 
+### Feedback van student assistent
+
 Vrijdag 17 februari heb ik een aantal feedback punten gehad van de student assistent Tim met betrekking tot mijn eerste prototype.
 
 - Misschien kan ik de classes uit mijn lists halen voor de character namen en een andere oplossing zoeken om het de tekst anders toe te voegen in Javascript.
 
 - Als ik tijd heb, kijken of ik in mijn Javascript error handling kan toevoegen met try, throw catch etc.
-=======
-# Eerste Prototype
 
-Voor vrijdag 17 februari, moest onze eerste "prototype" af zijn, zodat deze getest kan worden. Dit is hoe mijn eerste prototype eruit ziet:
+### Feedback van 2 mede-studenten
 
-[[/images/prototype1a.png]]
+Ik heb mijn eerste prototype laten testen door twee mede-studenten en heb de volgende feedback punten gekregen:
 
-# Feedback & testen week 2
-
-In week 2 heb ik mijn app laten testen door 2 studenten en heb ik feedback op mijn eerste prototype gekregen.
-
-Feedback punten die ik heb ontvangen:
-
--
->>>>>>> 31ec775e9adc1bbf5b0c104af06c680ad70c6254
+- Misschien dat ik er een puntensysteem in kan maken en als je het fout hebt, dan worden je punten ge-reset.
