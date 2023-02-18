@@ -207,4 +207,4 @@ Vrijdag 17 februari heb ik een aantal feedback punten gehad van de student assis
 
 Ik heb mijn eerste prototype laten testen door twee mede-studenten: Nina en Whitney, en heb de volgende feedback punten gekregen:
 
-- Misschien dat ik er een puntensysteem in kan maken en als je het fout hebt, dan worden je punten ge-reset.
+- check issues
