@@ -205,6 +205,10 @@ Vrijdag 17 februari heb ik een aantal feedback punten gehad van de student assis
 
 ### Feedback van 2 mede-studenten
 
-Ik heb mijn eerste prototype laten testen door twee mede-studenten: Nina en Whitney, en heb de volgende feedback punten gekregen:
+Ik heb feedback van 2 mede-studenten gekregen als issues:
 
-- check issues
+- Adding script in `<head></head>` tag
+- `const` Instead of `let` for constant variables
+- Maybe try using a `p` or `heading` instead of `span`
+- Add more comments to make my code more understandable
+- Too many divs, use maybe `figure`
