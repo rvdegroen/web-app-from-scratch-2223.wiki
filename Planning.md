@@ -11,3 +11,7 @@ Deze week zijn wij met de eindopdracht begonnen. Ik heb een user story gekozen, 
 Deze week hebben wij ook een gastcollege gehad van Campspace (Susan). Meer hierover kan je op [deze pagina](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/Campspace) lezen.
 
 # Week 3
+
+Deze week ben ik begonnen met het toevoegen van verschillende states in mijn project.
+
+Verder heb ik ook gewerkt om mijn javascript op te splitsen in verschillende modules.
