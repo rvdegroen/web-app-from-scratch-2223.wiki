@@ -114,11 +114,6 @@ Ik heb de characters' gezichten met figma uitgeknipt en als PNG geëxporteerd, z
 
 [[/images/google.png]]
 
-Hier heb je een overzicht met alle afbeeldingen die ik heb uitgeknipt:
-
-[[/images/characteroverzicht.png]]
-[NOTDONE]
-
 ## Ideeën
 
 Ik heb eigenlijk 4 ideeën gehad voor deze opdracht:
