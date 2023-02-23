@@ -58,3 +58,5 @@ Gevolg:
 8. Plan terugkomende meetings met betrokken teams
 
 # Reflectie
+
+De presentatie vond ik top en ook wel een beetje leerzaam. De tips zal ik meenemen voor in de toekomst en ik heb meer inzicht gekregen over de waarde van deze opleiding wat ik als iets positiefs beschouw.

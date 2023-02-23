@@ -6,7 +6,7 @@
 # Gastcolleges
 
 - [Campspace](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/Campspace)
-- [Dreanna Bosschert](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/Deanna-Bosschert)
+- [Deanna Bosschert](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/Deanna-Bosschert)
 
 # Notities
 
