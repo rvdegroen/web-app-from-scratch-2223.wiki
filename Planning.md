@@ -15,3 +15,7 @@ Deze week hebben wij ook een gastcollege gehad van Campspace (Susan). Meer hiero
 Allereerst heb ik mij deze week verdiept in hash routing om verschillende states toe te kunnen passen, waar ik ook deze week mee ben begonnen. Over hash routing kan je op de [hash router](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/Hash-router) pagina lezen en over verschillende states kan je op de [states](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/States) pagina lezen.
 
 Verder heb ik ook gewerkt om mijn javascript op te splitsen in verschillende modules.
+
+Als feedback heb ik gekregen dat ik goed moet nadenken over de verschillende pagina's die ik wil laten zien in mijn applicatie, dus daar zal ik in de vakantie mee verder gaan, aangezien ik ook een beetje achter loop.
+
+# Week 4
