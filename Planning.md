@@ -40,3 +40,6 @@ Ik vond dit toch wel een pittige periode. Eerst viel het wel mee, maar ik had in
 Ik vond het ontzettend interessant om te weten dat je een single page application kan maken met hash routing, want dat wist ik helemaal niet. Ook ben ik erachter gekomen dat kleine projecten best wel leuk kunnen zijn.
 
 Verder vond ik het ook wel interessante om verschillende states toe te passen, alleen heb ik in de laatste week daarvoor zelf niet zoveel tijd gehad (ik had er eerder aan moeten beginnen, I know, maar het starten is altijd zo lastig..).
+Als feedback heb ik gekregen dat ik goed moet nadenken over de verschillende pagina's die ik wil laten zien in mijn applicatie, dus daar zal ik in de vakantie mee verder gaan, aangezien ik ook een beetje achter loop.
+
+# Week 4
