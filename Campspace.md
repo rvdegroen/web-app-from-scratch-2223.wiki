@@ -1,5 +1,3 @@
-# Inhoud
-
 # About
 
 Ik ga deze pagina in het engels typen, omdat ik dan niet alles hoef te vertalen, omdat de spreker engels sprak. Deze gastcollege vond plaats bij de opleiding front-end. Het gastcollege werd gehouden door FDND.

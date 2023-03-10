@@ -11,7 +11,7 @@
 # Notities
 
 - [States](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/States) ✔
-- [Hash router](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/Hash-router) ❌
+- [Hash router](https://github.com/rvdegroen/web-app-from-scratch-2223/wiki/Hash-router) ✔
 
 ## Planning
 

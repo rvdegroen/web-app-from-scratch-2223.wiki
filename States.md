@@ -1,5 +1,14 @@
 # Inhoud
 
+- [Over states](#over-states)
+- [Blank state](#blank-state)
+- [Zero state](#zero-state)
+- [Loading state](#loading-state)
+- [Partial state](#partial-state)
+- [Error state](#error-state)
+- [Ideal state](#ideal-state)
+- [Empty state](#empty-state)
+
 # Over states
 
 Een applicatie heeft verschillende states, ook wel de UI stack genoemd. Deze steeds hangen heel erg af van de context. Hieronder leg ik de verschillende states uit.

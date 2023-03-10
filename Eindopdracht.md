@@ -207,3 +207,35 @@ Ik heb feedback van 2 mede-studenten gekregen als issues:
 - Maybe try using a `p` or `heading` instead of `span`
 - Add more comments to make my code more understandable
 - Too many divs, use maybe `figure`
+
+## Feedback op mijn tweede prototype - week 3
+
+Op mijn tweede prototype had ik niet veel verder gewerkt, omdat ik eigenlijk veel meer achterliep op CSS, waaraan ik ook genoeg tijd aan wilde besteden.
+
+Ik heb verder wel feedback gekregen op mijn prototype namelijk:
+
+- Ik moet goed nadenken over hoe ik hash routing wil toepassen
+
+# Derde prototype
+
+Mijn derde prototype heb ik voornamelijk in de vakantie (week 3.5) gemaakt en een beetje in week 4. In week 4 was ik overigens ziek, waardoor ik sommige minder aan mijn projecten heb kunnen werken dan ik had gewild.
+
+Ik was in de vakantie in een ander bestand begonnen om verder te werken aan mijn opdracht, omdat de feedback van die week ervoor in mijn hoofd bleef hangen. Ik wist dat ik misschien dan een pagina wilde toevoegen van characters, maar ik wist niet hoe ik dit vond passen in mijn design, waardoor ik het heel moeilijk vond om verder aan de opdracht te werken. Daarom had ik besloten om mijn oude werk los te laten (in een zekere zin, want ik wilde mijn oude werk ook niet kwijt) en om in een nieuw bestand te gaan werken, waarbij ik rekening heb gehouden met de hash routing.
+
+Aan het begin van week 4 was ik bijna klaar met de functionaliteiten (de debounce werkte niet goed, die ik later heb gefixed) en was ik nog niet begonnen met de styling. Ik heb namelijk aan mezelf gemerkt dat ik het makkelijker vind om styling toe te passen dan om deze te verwijderen. Het resultaat zag er als volgt uit (met minimale styling):
+
+[[/images/p31.png]]
+
+[[/images/p3.png]]
+
+## Feedback op mijn tweede prototype - week 4
+
+In week 4 heb ik last gehad van griep, waardoor ik minder snel kon werken dan ik had gewild. Ik heb een code review gehad van een mede-student die op de hoogte was dat ik nog niet was toegekomen aan de styling.
+
+De feedback punten die ik heb gekregen zijn:
+
+- It’s clear where I can navigate to and what each page contains before actually navigating to that page
+  - Like the quotes and quiz combination
+  - In the quiz, I would maybe prefer a different response than an alert
+  - Would also like to now what the correct answer was when giving a wrong answer
+  - Love that the filtering updates while typing
